@@ -1,0 +1,28 @@
+.div-img{
+    height: 200px;
+    width: 200px;
+   border-bottom-style: dotted;
+    border-bottom-color: green;
+    border-bottom-width: 3px;
+   
+}
+#Mochaid{
+  color: grey;
+  width: 200px;
+   border-top-width: 3px;
+ border-top-style: dotted;
+  border-top-color: red;
+}
+.cap{
+  border-style: double;
+  border-color: green;
+ border-right-width: 3px;
+ border-left-width: 3px;
+ border-top-width: 3px;
+ border-bottom-width: 3px;
+  border-top-left-radius: 3px;
+  height: 200px;
+  width: 200px;
+  color: orange;
+ 
+}

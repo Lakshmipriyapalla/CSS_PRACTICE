@@ -1,0 +1,25 @@
+*{
+    font-size: 30px; 
+}
+.my{
+    background-color: blueviolet;
+    font-style: italic;
+}
+#id1{
+    color: red;
+    background-color: green;
+}
+div{
+    height: 100px;
+    width: 200px;
+    border: 2px solid orangered;
+}
+[href="https://www.linkedin.com/feed/"]{
+    color: red;
+}
+h1,div{
+    color: blue;
+}
+.family-line span{
+    color:blue
+}
